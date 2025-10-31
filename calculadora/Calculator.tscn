@@ -1,0 +1,226 @@
+[gd_scene load_steps=5 format=3 uid="uid://cw73f12jrog25"]
+
+[ext_resource type="Script" uid="uid://yiqu48n1hmw8" path="res://num_pad.gd" id="1_4crke"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_onb32"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4crke"]
+bg_color = Color(0.46229059, 0.46229064, 0.4622904, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v7csn"]
+bg_color = Color(0.19076231, 0.19076234, 0.19076231, 1)
+
+[node name="Root" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_lock_ = true
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_onb32")
+metadata/_edit_lock_ = true
+
+[node name="Panel" type="Panel" parent="Panel"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 52.0
+offset_right = 239.0
+offset_bottom = 413.0
+metadata/_edit_group_ = true
+
+[node name="NumPad" type="GridContainer" parent="Panel/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -79.0
+offset_top = -60.0
+offset_right = 79.0
+offset_bottom = 152.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 3
+script = ExtResource("1_4crke")
+metadata/_edit_group_ = true
+
+[node name="1" type="Button" parent="Panel/Panel/NumPad"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "1"
+
+[node name="2" type="Button" parent="Panel/Panel/NumPad"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "2"
+
+[node name="3" type="Button" parent="Panel/Panel/NumPad"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "3"
+
+[node name="4" type="Button" parent="Panel/Panel/NumPad"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "4"
+
+[node name="5" type="Button" parent="Panel/Panel/NumPad"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "5"
+
+[node name="6" type="Button" parent="Panel/Panel/NumPad"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "6"
+
+[node name="7" type="Button" parent="Panel/Panel/NumPad"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "7"
+
+[node name="8" type="Button" parent="Panel/Panel/NumPad"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "8"
+
+[node name="9" type="Button" parent="Panel/Panel/NumPad"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "9"
+
+[node name="Space" type="Control" parent="Panel/Panel/NumPad"]
+layout_mode = 2
+
+[node name="0" type="Button" parent="Panel/Panel/NumPad"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "0"
+
+[node name="Numero" type="Label" parent="Panel/Panel"]
+z_index = 1
+layout_mode = 0
+offset_left = 28.0
+offset_top = 31.0
+offset_right = 202.0
+offset_bottom = 100.0
+theme_override_font_sizes/font_size = 32
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 1
+autowrap_mode = 1
+clip_text = true
+
+[node name="Panel" type="Panel" parent="Panel/Panel/Numero"]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_v7csn")
+
+[node name="Panel2" type="Panel" parent="Panel"]
+layout_mode = 0
+offset_left = 260.0
+offset_top = 128.0
+offset_right = 393.0
+offset_bottom = 413.0
+metadata/_edit_group_ = true
+
+[node name="Enter" type="Button" parent="Panel/Panel2"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 0
+offset_left = 14.0
+offset_top = 225.0
+offset_right = 118.0
+offset_bottom = 275.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "Enter"
+
+[node name="Undo" type="Button" parent="Panel/Panel2"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 0
+offset_left = 15.0
+offset_top = 12.0
+offset_right = 118.0
+offset_bottom = 62.0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "Crtl-Z"
+
+[node name="Operations" type="GridContainer" parent="Panel/Panel2"]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 99.0
+offset_right = 118.0
+offset_bottom = 208.0
+columns = 2
+metadata/_edit_group_ = true
+
+[node name="Addition" type="Button" parent="Panel/Panel2/Operations"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "+"
+
+[node name="Sub" type="Button" parent="Panel/Panel2/Operations"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "-
+"
+
+[node name="Division" type="Button" parent="Panel/Panel2/Operations"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "/"
+
+[node name="Multiplication" type="Button" parent="Panel/Panel2/Operations"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_4crke")
+text = "*"
+
+[connection signal="pressed" from="Panel/Panel/NumPad/1" to="Panel/Panel/NumPad" method="_on_pressed" flags=18]
+[connection signal="pressed" from="Panel/Panel/NumPad/2" to="Panel/Panel/NumPad" method="_on_pressed" flags=18]
+[connection signal="pressed" from="Panel/Panel/NumPad/3" to="Panel/Panel/NumPad" method="_on_pressed" flags=18]
+[connection signal="pressed" from="Panel/Panel/NumPad/4" to="Panel/Panel/NumPad" method="_on_pressed" flags=18]
+[connection signal="pressed" from="Panel/Panel/NumPad/5" to="Panel/Panel/NumPad" method="_on_pressed" flags=18]
+[connection signal="pressed" from="Panel/Panel/NumPad/6" to="Panel/Panel/NumPad" method="_on_pressed" flags=18]
+[connection signal="pressed" from="Panel/Panel/NumPad/7" to="Panel/Panel/NumPad" method="_on_pressed" flags=18]
+[connection signal="pressed" from="Panel/Panel/NumPad/8" to="Panel/Panel/NumPad" method="_on_pressed" flags=18]
+[connection signal="pressed" from="Panel/Panel/NumPad/9" to="Panel/Panel/NumPad" method="_on_pressed" flags=18]
+[connection signal="pressed" from="Panel/Panel/NumPad/0" to="Panel/Panel/NumPad" method="_on_pressed" flags=18]
+[connection signal="pressed" from="Panel/Panel2/Enter" to="Panel/Panel/NumPad" method="_on_enter_pressed"]
+[connection signal="pressed" from="Panel/Panel2/Undo" to="Panel/Panel/NumPad" method="_on_undo_pressed"]
+[connection signal="pressed" from="Panel/Panel2/Operations/Addition" to="Panel/Panel/NumPad" method="_on_addition_pressed"]
+[connection signal="pressed" from="Panel/Panel2/Operations/Sub" to="Panel/Panel/NumPad" method="_on_sub_pressed"]
+[connection signal="pressed" from="Panel/Panel2/Operations/Division" to="Panel/Panel/NumPad" method="_on_division_pressed"]
+[connection signal="pressed" from="Panel/Panel2/Operations/Multiplication" to="Panel/Panel/NumPad" method="_on_multiplication_pressed"]
